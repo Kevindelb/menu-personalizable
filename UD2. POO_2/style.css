@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#menuContainer {
+font-family: 'Courier New', Courier, monospace;
+background-color: #f59e9e;
+border: 10px double #000000;
+width: fit-content;
+padding: 0px;
+}
+
+#menuContainer ul li {
+list-style-type: none;
+padding: 10px;
+border: 1px solid black;
+
+}
+#menuContainer ul li ul li{
+background-color: antiquewhite;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+display: block;
+}
+
+#menuContainer ul li a {
+text-decoration: none;
+}
+
+
+
+#menuContainer2 {
+font-family: 'Courier New', Courier, monospace;
+background-color: #86ff9a;
+border: 10px double #000000;
+width: fit-content;
+padding: 0px;
+}
+
+#menuContainer2 ul li {
+list-style-type: none;
+padding: 10px;
+border: 1px solid black;
+
+}
+#menuContainer2 ul li ul li{
+background-color: rgb(178, 237, 241);
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+display: block;
+}
+
+#menuContainer2 ul li a {
+text-decoration: none;
+}
+
+
+
+
+
+#menuContainer3 {
+font-family: 'Courier New', Courier, monospace;
+background-color: #86ff9a;
+border: 10px double #000000;
+width: fit-content;
+padding: 0px;
+}
+
+#menuContainer3 ul li {
+list-style-type: none;
+padding: 10px;
+border: 1px solid black;
+
+}
+#menuContainer3 ul li ul li{
+background-color: rgb(178, 237, 241);
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+display: block;
+}
+
+#menuContainer3 ul li a {
+text-decoration: none;
+}
